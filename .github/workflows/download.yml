@@ -4,11 +4,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Download files
+      - name: Download files from LibreELEC mirror
         run: |
           mkdir -p linaro
-          wget -O linaro/gcc-linaro-4.9-2016.02-x86_64_arm-eabi.tar.xz https://releases.linaro.org/components/toolchain/binaries/4.9-2016.02/arm-eabi/gcc-linaro-4.9-2016.02-x86_64_arm-eabi.tar.xz
-          wget -O linaro/gcc-linaro-4.9-2016.02-x86_64_aarch64-elf.tar.xz https://releases.linaro.org/components/toolchain/binaries/4.9-2016.02/aarch64-elf/gcc-linaro-4.9-2016.02-x86_64_aarch64-elf.tar.xz
+          wget -O linaro/gcc-linaro-arm-eabi-4.9.4-2016.02.tar.xz https://sources.libreelec.tv/mirror/gcc-linaro-arm-eabi/gcc-linaro-arm-eabi-4.9.4-2016.02.tar.xz
+          wget -O linaro/gcc-linaro-aarch64-elf-4.9.4-2016.02.tar.xz https://sources.libreelec.tv/mirror/gcc-linaro-aarch64-elf/gcc-linaro-aarch64-elf-4.9.4-2016.02.tar.xz
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
